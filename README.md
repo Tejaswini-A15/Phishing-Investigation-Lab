@@ -87,8 +87,7 @@ For each investigation, document:
 -   **Rationale:**
 -   **Recommended next steps:**
 
-Do not label an email as malicious unless the available evidence
-supports that conclusion.
+
 
 ## Disclaimer
 
